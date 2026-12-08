@@ -93,11 +93,11 @@ function ProfilePage() {
         ) : ( 
           <p className="text-base text-slate-900 whitespace-pre-line">{formData[name] || "—"}</p> 
         )}
-      </div>
+      </div> 
     ); 
   }
    return (
-    <div className="min-h-screen w-full bg-[#0B132B] overflow-x-hidden"> 
+    <div className="min-h-screen w-full bg-[#0B132B] overflow-x-hidden">
       {/* Header */}
       <header className="sticky top-0 z-10 border-b border-slate-200 bg-white px-4 sm:px-6 py-4">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between max-w-7xl mx-auto w-full">

@@ -28,7 +28,7 @@ function  HomePage() {
   function handleSearch() {
     const results = searchjobs(searchQuery, selectedLevel)
     setfilteredJobs(results);
-    setSearchQuery("")
+    setSearchQuery("") 
   }
   function handleViewDetails(jobid) {
     navigate(`/job/${jobid}`);

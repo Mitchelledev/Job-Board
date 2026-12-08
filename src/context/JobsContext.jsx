@@ -7,7 +7,7 @@ export function JobsProvider({children}) {
     const savedjobs = localStorage.getItem("jobs")
     return savedjobs ? JSON.parse(savedjobs) : []; 
   });
-  const [applications, setApplications] = useState([]);  
+  const [applications, setApplications] = useState([]); 
 
   function initializeJobs(){
     const mockjobs = [ 
@@ -36,7 +36,7 @@ export function JobsProvider({children}) {
   }
 
   useEffect(() => {
-    localStorage.setItem("jobs", JSON.stringify(jobs)); 
+    localStorage.setItem("jobs", JSON.stringify(jobs));
   }, [jobs]);
 
   function getJobs(){
@@ -47,15 +47,15 @@ export function JobsProvider({children}) {
   }
   function searchjobs(query, level) {
     return jobs.filter(job => {
-      const matchQuery = job.title.toLowerCase().includes(query.toLowerCase()) ||
+      const matchQuery = job.title.toLowerCase().includes(query.toLowerCase()) || 
                          job.company.toLowerCase().includes(query.toLowerCase()) 
       const matchLevel = level === "All Levels" || job.level === level
-      return matchQuery && matchLevel;                   
+      return matchQuery && matchLevel;                    
     });
   }
   function applyToJob(jobId, userEmail) {
     const application = {
-      id: Math.random(),
+      id: Math.random(), 
       jobId,
       userEmail,
       appliedAt: new Date().toLocaleDateString(), 
@@ -101,7 +101,7 @@ export function JobsProvider({children}) {
       deletejob
     }}>
       {children}
-    </JobsContext.Provider>
+    </JobsContext.Provider> 
   );
 }
 export default JobsContext; 
